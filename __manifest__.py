@@ -10,6 +10,7 @@
     'depends': ['base'],
     'data': [],
     'installable': True,
-    'application': False,
+    'application': True,
     'license': 'LGPL-3',
+    'auto_install': False,
 }
