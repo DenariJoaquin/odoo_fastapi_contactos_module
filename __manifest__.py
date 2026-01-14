@@ -1,16 +1,15 @@
-
 {
     'name': 'FastAPI Odoo Contactos',
     'version': '1.0.0',
-    'summary': 'Módulo mínimo para registrar la integración FastAPI-Odoo',
-    'description': 'Addon mínimo con manifest e init para instalación en Odoo.',
+    'summary': 'Módulo minimo para registrar la integración FastAPI-Odoo',
+    'description': 'Addon minimo con manifest e init para instalación en Odoo.',
     'author': 'Joaquin Denari',
     'website': 'https://github.com/DenariJoaquin/FastAPI-Odoo-contactos',
-    'category': 'Contacts',
+    'category': 'Tools',
     'depends': ['base'],
-    'data': [],
+    'data': ['controllers/main.py'],
     'installable': True,
-    'application': True,
+    'application': False,
     'license': 'LGPL-3',
     'auto_install': False,
 }
